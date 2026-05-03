@@ -1,0 +1,5 @@
+#!/bin/bash
+# run — entry point for the TSP solver.
+# Usage: cat input.txt | bash run
+#   or : bash run < input.txt
+python3 tsp_solver.py
